@@ -1,0 +1,1702 @@
+{
+    "0x01": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } }
+        ],
+        "stairs": [
+            { "port": "0_0:ne", "pos": { "x": 0.5, "y": 0.1 } }
+        ]
+    },
+    "0x02": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:se", "pos": { "x": 0.50, "y": 0.9 } }
+        ],
+        "stairs": [
+            { "port": "1_0:n", "pos": { "x": 0.80, "y": 0.1 } }
+        ]
+    },
+    "0x04": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } }
+        ]
+    },
+    "0x06": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0x07": {
+        "portType": "grid_2x2",
+        "doors": [],
+        "stairs": [
+            { "port": "1_0:c", "pos": { "x": 0.8, "y": 0.20 } }
+        ]
+    },
+    "0x09": {
+        "portType": "grid_2x2",
+        "doors": [],
+        "stairs": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ]
+    },
+    "0x0a": {
+        "portType": "default",
+        "doors": [
+        ],
+        "stairs": [
+            { "port": "n", "pos": { "x": 0.5, "y": 0.1 } }
+        ]
+    },
+    "0x0b": {
+        "portType": "grid_2x2",
+        "doors": [
+        ],
+        "stairs": [
+            { "port": "1_0:c", "pos": { "x": 0.8, "y": 0.2 } }
+        ]
+    },
+    "0x0c": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:se", "pos": { "x": 0.5, "y": 0.9 }, "lobby": 1 }
+        ],
+        "stairs": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.15 } },
+            { "port": "0_0:ne", "pos": { "x": 0.5, "y": 0.1 } },
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.15 } }
+        ]
+    },
+    "0x0d": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": [
+        ]
+    },
+    "0x0e": {
+        "portType": "grid_2x2",
+        "doors": [
+        ],
+        "stairs": [
+            { "port": "0_1:n", "pos": { "x": 0.25, "y": 0.6 } }
+        ]
+    },
+    "0x11": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } }
+        ],
+        "stairs": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ]
+    },
+    "0x12": {
+        "portType": "default",
+        "doors": [
+            { "port": "n", "pos": { "x": 0.5, "y": 0.1 } },
+            { "port": "s", "pos": { "x": 0.5, "y": 0.9 }, "lobby": 1 }
+        ],
+        "stairs": []
+    },
+    "0x13": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0x14": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } },
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } },
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } },
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0x15": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } }
+        ],
+        "stairs": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } }
+        ]
+    },
+    "0x16": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } }
+        ],
+        "stairs": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ]
+    },
+    "0x17": {
+        "portType": "grid_4x4",
+        "doors": [],
+        "stairs": [
+            { "port": "0_1:n", "pos": { "x": 0.125, "y": 0.25 } },
+            { "port": "3_1:n", "pos": { "x": 0.875, "y": 0.25 } }
+        ]
+    },
+    "0x19": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } },
+            { "port": "1_0:se", "pos": { "x": 0.9, "y": 0.5 } }
+        ],
+        "stairs": []
+    },
+    "0x1a": {
+        "portType": "grid_4x4",
+        "doors": [
+            { "port": "0_0:sw", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "0_1:sw", "pos": { "x": 0.1, "y": 0.5 } },
+            { "port": "0_3:se", "pos": { "x": 0.25, "y": 0.9 } },
+            { "port": "2_3:se", "pos": { "x": 0.75, "y": 0.9 } }
+        ],
+        "stairs": [
+            { "port": "2_0:n", "pos": { "x": 0.625, "y": 0.1 } },
+            { "port": "3_0:n", "pos": { "x": 0.875, "y": 0.1 } }
+        ]
+    },
+    "0x1b": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": [
+            { "port": "1_0:c", "pos": { "x": 0.8, "y": 0.2 } }
+        ]
+    },
+    "0x1c": {
+        "portType": "grid_4x4",
+        "doors": [
+        ],
+        "stairs": [
+            { "port": "0_2:n", "pos": { "x": 0.125, "y": 0.6 } }
+        ]
+    },
+    "0x1d": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } }
+        ],
+        "stairs": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ]
+    },
+    "0x1e": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } },
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } }
+        ],
+        "stairs": [
+            { "port": "0_1:n", "pos": { "x": 0.25, "y": 0.6 } }
+        ]
+    },
+    "0x1f": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } }
+        ],
+        "stairs": [
+            { "port": "1_1:c", "pos": { "x": 0.75, "y": 0.7 } }
+        ]
+    },
+    "0x20": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0x21": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0x22": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } },
+            { "port": "0_1:se", "pos": { "x": 0.5, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0x23": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 }, "lobby": 1 },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0x24": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } },
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 }, "lobby": 1 }
+        ],
+        "stairs": []
+    },
+    "0x26": {
+        "portType": "grid_4x4",
+        "doors": [
+            { "port": "1_3:se", "pos": { "x": 0.5, "y": 0.9 } }
+        ],
+        "stairs": [
+            { "port": "2_0:n", "pos": { "x": 0.625, "y": 0.1 } },
+            { "port": "3_0:n", "pos": { "x": 0.875, "y": 0.1 } },
+            { "port": "3_2:n", "pos": { "x": 0.875, "y": 0.6 } }
+        ]
+    },
+    "0x27": {
+        "portType": "grid_4x4",
+        "doors": [],
+        "stairs": [
+            { "port": "0_1:n", "pos": { "x": 0.125, "y": 0.25 } },
+            { "port": "3_1:n", "pos": { "x": 0.875, "y": 0.25 } }
+        ]
+    },
+    "0x28": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:se", "pos": { "x": 0.5, "y": 0.9 }, "lobby": 1 }
+        ],
+        "stairs": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } }
+        ]
+    },
+    "0x29": {
+        "portType": "grid_2x2",
+        "doors": [],
+        "stairs": []
+    },
+    "0x2a": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } },
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } },
+            { "port": "1_0:se", "pos": { "x": 0.9, "y": 0.5 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": [
+        ]
+    },
+    "0x2b": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "0_0:sw", "pos": { "x": 0.1, "y": 0.5 } },
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } }
+        ],
+        "stairs": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ]
+    },
+    "0x2e": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ],
+        "stairs": [
+        ]
+    },
+    "0x30": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } }
+        ],
+        "stairs": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ]
+    },
+    "0x31": {
+        "portType": "grid_4x4",
+        "doors": [
+        ],
+        "stairs": [
+            { "port": "3_1:n", "pos": { "x": 0.875, "y": 0.25 } },
+            { "port": "2_2:e", "pos": { "x": 0.75, "y": 0.625 } }
+        ]
+    },
+    "0x32": {
+        "portType": "default",
+        "doors": [
+            { "port": "n", "pos": { "x": 0.5, "y": 0.1 } }
+        ],
+        "stairs": [
+            { "port": "s", "pos": { "x": 0.5, "y": 0.9 } }
+        ]
+    },
+    "0x33": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0x34": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": [
+            { "port": "0_1:n", "pos": { "x": 0.25, "y": 0.6 } }
+        ]
+    },
+    "0x35": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } },
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0x36": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:ne", "pos": { "x": 0.5, "y": 0.1 } },
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } },
+            { "port": "0_1:se", "pos": { "x": 0.5, "y": 0.9 } },
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0x37": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } },
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0x38": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } }
+        ],
+        "stairs": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } }
+        ]
+    },
+    "0x39": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0x3a": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "0_1:se", "pos": { "x": 0.5, "y": 0.9 } }
+        ],
+        "stairs": [
+            { "port": "0_0:ne", "pos": { "x": 0.5, "y": 0.1 } }
+        ]
+    },
+    "0x3b": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } }
+        ],
+        "stairs": [
+           { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ]
+    },
+    "0x3d": {
+        "portType": "grid_2x2",
+        "doors": [
+           { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": [
+           { "port": "1_1:c", "pos": { "x": 0.75, "y": 0.8 } }
+        ]
+    },
+    "0x3e": {
+        "portType": "grid_2x2",
+        "doors": [
+           { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": [
+        ]
+    },
+    "0x3f": {
+        "portType": "grid_4x4",
+        "doors": [
+        ],
+        "stairs": [
+           { "port": "1_2:n", "pos": { "x": 0.375, "y": 0.6 } },
+           { "port": "2_2:se", "pos": { "x": 0.75, "y": 0.7 } }
+        ]
+    },
+    "0x40": {
+        "portType": "grid_2x2",
+        "doors": [
+        ],
+        "stairs": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "1_1:n", "pos": { "x": 0.8, "y": 0.6 } }
+        ]
+    },
+    "0x41": {
+        "portType": "grid_4x4",
+        "doors": [
+            { "port": "1_3:se", "pos": { "x": 0.5, "y": 0.9 } }
+        ],
+        "stairs": [
+            { "port": "3_0:n", "pos": { "x": 0.875, "y": 0.1 } }
+        ]
+    },
+    "0x42": {
+        "portType": "grid_4x4",
+        "doors": [],
+        "stairs": [
+            { "port": "1_0:ne", "pos": { "x": 0.5, "y": 0.1 } },
+            { "port": "3_0:n", "pos": { "x": 0.875, "y": 0.1 } }
+        ]
+    },
+    "0x43": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0x44": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0x45": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } }
+        ],
+        "stairs": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } }
+        ]
+    },
+    "0x46": {
+        "portType": "default",
+        "doors": [
+            { "port": "n", "pos": { "x": 0.5, "y": 0.1 } }
+        ],
+        "stairs": []
+    },
+    "0x49": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0x4a": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:ne", "pos": { "x": 0.5, "y": 0.1 } },
+            { "port": "0_1:ne", "pos": { "x": 0.5, "y": 0.9 }, "lobby": 1 }
+        ],
+        "stairs": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ]
+    },
+    "0x4b": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } }
+        ],
+        "stairs": [
+        ]
+    },
+    "0x4c": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ]
+    },
+    "0x4d": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } }
+        ],
+        "stairs": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ]
+    },
+    "0x4e": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } }
+        ],
+        "stairs": [
+            { "port": "1_0:e", "pos": { "x": 0.875, "y": 0.2 } }
+        ]
+    },
+    "0x4f": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } }
+        ],
+        "stairs": [
+        ]
+    },
+    "0x50": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } },
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } }
+        ],
+        "stairs": []
+    },
+    "0x51": {
+        "portType": "default",
+        "doors": [
+            { "port": "n", "pos": { "x": 0.5, "y": 0.1 } }
+        ],
+        "stairs": [
+            { "port": "s", "pos": { "x": 0.5, "y": 0.9 } }
+        ]
+    },
+    "0x52": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.85 } },
+            { "port": "0_1:se", "pos": { "x": 0.5, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0x53": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ],
+        "stairs": []
+    },
+    "0x54": {
+        "portType": "grid_2x2",
+        "doors": [],
+        "stairs": [
+            { "port": "0_1:n", "pos": { "x": 0.25, "y": 0.6 } }
+        ]
+    },
+    "0x55": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0x56": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 }, "lobby": 1 },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0x57": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } },
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 }, "lobby": 1 },
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0x58": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } },
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 }, "lobby": 1 },
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0x59": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 }, "lobby": 1 }
+        ],
+        "stairs": []
+    },
+    "0x5a": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } }
+        ],
+        "stairs": [
+        ]
+    },
+    "0x5b": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } },
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } }
+        ],
+        "stairs": [
+        ]
+    },
+    "0x5c": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } }
+        ],
+        "stairs": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ]
+    },
+    "0x5d": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ]
+    },
+    "0x5e": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": [
+            { "port": "0_1:c", "pos": { "x": 0.125, "y": 0.8 } }
+        ]
+    },
+    "0x5f": {
+        "portType": "grid_4x4",
+        "doors": [
+            { "port": "0_2:sw", "pos": { "x": 0.1, "y": 0.75 } }
+        ],
+        "stairs": [
+            { "port": "0_2:n", "pos": { "x": 0.125, "y": 0.6 } },
+            { "port": "1_2:n", "pos": { "x": 0.375, "y": 0.6 } }
+        ]
+    },
+    "0x60": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } },
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } },
+            { "port": "1_0:se", "pos": { "x": 0.85, "y": 0.5 } }
+        ],
+        "stairs": []
+    },
+    "0x61": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "0_0:sw", "pos": { "x": 0.15, "y": 0.5 } },
+            { "port": "0_1:se", "pos": { "x": 0.5, "y": 0.9 }, "lobby": 1 },
+            { "port": "1_0:se", "pos": { "x": 0.85, "y": 0.5 } }
+        ],
+        "stairs": [
+            { "port": "0_0:ne", "pos": { "x": 0.5, "y": 0.1 } }
+        ]
+    },
+    "0x62": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.15 } },
+            { "port": "0_0:ne", "pos": { "x": 0.5, "y": 0.1 } },
+            { "port": "0_0:sw", "pos": { "x": 0.15, "y": 0.5 } },
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 }, "lobby": 1 }
+        ],
+        "stairs": []
+    },
+    "0x63": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 }, "lobby": 1 }
+        ],
+        "stairs": []
+    },
+    "0x64": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_1:e", "pos": { "x": 1, "y": 0.75 } }
+        ],
+        "stairs": [
+            { "port": "0_1:n", "pos": { "x": 0.25, "y": 0.6 } }
+        ]
+    },
+    "0x65": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:w", "pos": { "x": 0, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0x66": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ]
+    },
+    "0x67": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0x68": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0x6a": {
+        "portType": "grid_4x4",
+        "doors": [
+            { "port": "2_0:ne", "pos": { "x": 0.75, "y": 0.1 } }
+        ],
+        "stairs": [
+            { "port": "2_0:n", "pos": { "x": 0.625, "y": 0.1 } },
+            { "port": "3_0:n", "pos": { "x": 0.875, "y": 0.1 } }
+        ]
+    },
+    "0x6b": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ],
+        "stairs": [
+            { "port": "0_0:ne", "pos": { "x": 0.5, "y": 0.1 } }
+        ]
+    },
+    "0x6c": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } }
+        ]
+    },
+    "0x6d": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0x6e": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ],
+        "stairs": [
+            { "port": "1_0:e", "pos": { "x": 0.85, "y": 0.20 } }
+        ]
+    },
+    "0x70": {
+        "portType": "grid_4x4",
+        "doors": [],
+        "stairs": [
+            { "port": "0_0:n", "pos": { "x": 0.125, "y": 0.1 } },
+            { "port": "1_0:n", "pos": { "x": 0.375, "y": 0.1 } }
+        ]
+    },
+    "0x71": {
+        "portType": "grid_4x4",
+        "doors": [
+            { "port": "0_3:se", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": [
+            { "port": "1_0:n", "pos": { "x": 0.375, "y": 0.1 } }
+        ]
+    },
+    "0x72": {
+        "portType": "grid_4x4",
+        "doors": [
+            { "port": "0_3:s", "pos": { "x": 0.125, "y": 1 } },
+            { "port": "1_3:s", "pos": { "x": 0.375, "y": 1 } }
+        ],
+        "stairs": [
+            { "port": "1_0:ne", "pos": { "x": 0.5, "y": 0.2 } }
+        ]
+    },
+    "0x73": {
+        "portType": "grid_4x4",
+        "doors": [
+            { "port": "3_2:e", "pos": { "x": 1, "y": 0.625 } },
+            { "port": "3_3:s", "pos": { "x": 0.875, "y": 1 } }
+        ],
+        "stairs": []
+    },
+    "0x74": {
+        "portType": "grid_4x4",
+        "doors": [
+            { "port": "0_2:w", "pos": { "x": 0, "y": 0.625 } },
+            { "port": "3_2:e", "pos": { "x": 1, "y": 0.625 } },
+            { "port": "0_3:s", "pos": { "x": 0.125, "y": 1 } },
+            { "port": "3_3:s", "pos": { "x": 0.875, "y": 1 } }
+        ],
+        "stairs": []
+    },
+    "0x75": {
+        "portType": "grid_4x4",
+        "doors": [
+            { "port": "0_2:w", "pos": { "x": 0, "y": 0.625 } },
+            { "port": "0_3:se", "pos": { "x": 0.25, "y": 1 } },
+            { "port": "2_3:se", "pos": { "x": 0.75, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0x76": {
+        "portType": "grid_4x4",
+        "doors": [
+            { "port": "0_0:ne", "pos": { "x": 0.25, "y": 0.15 } }
+        ],
+        "stairs": [
+            { "port": "2_0:n", "pos": { "x": 0.625, "y": 0.1 } },
+            { "port": "3_0:n", "pos": { "x": 0.875, "y": 0.1 } },
+            { "port": "3_2:n", "pos": { "x": 0.875, "y": 0.6 } }
+        ]
+    },
+    "0x77": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:se", "pos": { "x": 0.5, "y": 0.9 }, "lobby": 1 }
+        ],
+        "stairs": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "0_1:c", "pos": { "x": 0.3, "y": 0.65 } },
+            { "port": "1_1:c", "pos": { "x": 0.7, "y": 0.65 } }
+        ]
+    },
+    "0x7b": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } },
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0x7c": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0x7d": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } },
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0x7e": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } },
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } }
+        ],
+        "stairs": [
+            { "port": "0_1:c", "pos": { "x": 0.125, "y": 0.8 } }
+        ]
+    },
+    "0x7f": {
+        "portType": "grid_4x4",
+        "doors": [
+            { "port": "0_0:sw", "pos": { "x": 0.1, "y": 0.25 } }
+        ],
+        "stairs": [
+            { "port": "0_2:n", "pos": { "x": 0.125, "y": 0.6 } }
+        ]
+    },
+    "0x80": {
+        "portType": "grid_2x2",
+        "doors": [],
+        "stairs": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } }
+        ]
+    },
+    "0x81": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "1_0:e", "pos": { "x": 1, "y": 0.25 } },
+            { "port": "1_1:e", "pos": { "x": 1, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0x82": {
+        "portType": "grid_4x4",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.125, "y": 0 } },
+            { "port": "1_0:n", "pos": { "x": 0.375, "y": 0 } },
+            { "port": "0_0:sw", "pos": { "x": 0, "y": 0.25 } },
+            { "port": "0_2:sw", "pos": { "x": 0, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0x83": {
+        "portType": "grid_4x4",
+        "doors": [
+            { "port": "0_3:se", "pos": { "x": 0.25, "y": 0.9 }, "lobby": 1 },
+            { "port": "3_0:n", "pos": { "x": 0.875, "y": 0 } }
+        ],
+        "stairs": []
+    },
+    "0x84": {
+        "portType": "grid_4x4",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.125, "y": 0 } },
+            { "port": "1_0:ne", "pos": { "x": 0.5, "y": 0 } },
+            { "port": "3_0:n", "pos": { "x": 0.875, "y": 0 } },
+            { "port": "1_3:se", "pos": { "x": 0.5, "y": 0.9 }, "lobby": 1 },
+            { "port": "3_0:se", "pos": { "x": 1, "y": 0.25 } }
+        ],
+        "stairs": []
+    },
+    "0x85": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0 } },
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "0_0:w", "pos": { "x": 0, "y": 0.25 } },
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 }, "lobby": 1 }
+        ],
+        "stairs": []
+    },
+    "0x87": {
+        "portType": "grid_2x2",
+        "doors": [],
+        "stairs": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "0_1:n", "pos": { "x": 0.25, "y": 0.6 } }
+        ]
+    },
+    "0x89": {
+        "portType": "grid_2x2",
+        "doors": [],
+        "stairs": []
+    },
+    "0x8b": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } },
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } }
+        ],
+        "stairs": []
+    },
+    "0x8c": {
+        "portType": "grid_4x4",
+        "doors": [
+            { "port": "0_0:sw", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "3_0:se", "pos": { "x": 0.9, "y": 0.25 } },
+            { "port": "0_3:se", "pos": { "x": 0.25, "y": 0.9 } },
+            { "port": "2_3:se", "pos": { "x": 0.75, "y": 0.9 } }
+        ],
+        "stairs": [
+            { "port": "0_0:ne", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "2_0:ne", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "0_3:n", "pos": { "x": 0.125, "y": 0.6 } }
+        ]
+    },
+    "0x8d": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0x8e": {
+        "portType": "grid_4x4",
+        "doors": [
+            { "port": "2_0:ne", "pos": { "x": 0.75, "y": 0.1 } }
+        ],
+        "stairs": [
+            { "port": "2_0:n", "pos": { "x": 0.625, "y": 0.1 } }
+        ]
+    },
+    "0x90": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0x91": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": [
+            { "port": "1_0:c", "pos": { "x": 0.75, "y": 0.35 } }
+        ]
+    },
+    "0x92": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0x93": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } }
+        ],
+        "stairs": [
+            { "port": "0_0:ne", "pos": { "x": 0.5, "y": 0.1 } }
+        ]
+    },
+    "0x95": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } },
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } }
+        ],
+        "stairs": []
+    },
+    "0x96": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } }
+        ],
+        "stairs": [
+            { "port": "1_1:c", "pos": { "x": 0.75, "y": 0.75 } }
+        ]
+    },
+    "0x97": {
+        "portType": "grid_4x4",
+        "doors": [],
+        "stairs": [
+            { "port": "1_0:n", "pos": { "x": 0.375, "y": 0.1 } }
+        ]
+    },
+    "0x98": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 }, "lobby": 1 }
+        ],
+        "stairs": [
+            { "port": "1_1:n", "pos": { "x": 0.75, "y": 0.6 } }
+        ]
+    },
+    "0x99": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:se", "pos": { "x": 0.5, "y": 0.9 } }
+        ],
+        "stairs": [
+            { "port": "0_1:n", "pos": { "x": 0.25, "y": 0.6 } }
+        ]
+    },
+    "0x9b": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0x9c": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0x9d": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } }
+        ],
+        "stairs": [
+        ]
+    },
+    "0x9e": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ]
+    },
+    "0x9f": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } },
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0xa0": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } }
+        ],
+        "stairs": [
+            { "port": "1_0:c", "pos": { "x": 0.75, "y": 0.35 } }
+        ]
+    },
+    "0xa1": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } },
+            { "port": "1_0:se", "pos": { "x": 0.9, "y": 0.5 } }
+        ],
+        "stairs": []
+    },
+    "0xa2": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:sw", "pos": { "x": 0.1, "y": 0.5 } },
+            { "port": "0_1:se", "pos": { "x": 0.5, "y": 0.9 } },
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } },
+            { "port": "1_0:se", "pos": { "x": 0.9, "y": 0.5 } }
+        ],
+        "stairs": [
+            { "port": "0_0:ne", "pos": { "x": 0.5, "y": 0.1 } }
+        ]
+    },
+    "0xa3": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:sw", "pos": { "x": 0.1, "y": 0.5 } },
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0xa4": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0xa5": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ],
+        "stairs": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } }
+        ]
+    },
+    "0xa6": {
+        "portType": "grid_2x2",
+        "doors": [],
+        "stairs": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ]
+    },
+    "0xa7": {
+        "portType": "grid_2x2",
+        "doors": [],
+        "stairs": []
+    },
+    "0xa8": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } },
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } },
+            { "port": "1_0:se", "pos": { "x": 0.9, "y": 0.5 } }
+        ],
+        "stairs": []
+    },
+    "0xa9": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:ne", "pos": { "x": 0.5, "y": 0.1 } },
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "0_0:sw", "pos": { "x": 0.1, "y": 0.5 } },
+            { "port": "0_1:se", "pos": { "x": 0.5, "y": 0.9 } },
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } },
+            { "port": "1_0:se", "pos": { "x": 0.9, "y": 0.5 } }
+        ],
+        "stairs": []
+    },
+    "0xaa": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "0_0:sw", "pos": { "x": 0.1, "y": 0.5 } },
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0xab": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": [
+            { "port": "0_1:n", "pos": { "x": 0.25, "y": 0.6 } }
+        ]
+    },
+    "0xac": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0xae": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } }
+        ],
+        "stairs": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ]
+    },
+    "0xaf": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } }
+        ],
+        "stairs": []
+    },
+    "0xb0": {
+        "portType": "grid_2x2",
+        "doors": [],
+        "stairs": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "1_1:n", "pos": { "x": 0.75, "y": 0.6 } }
+        ]
+    },
+    "0xb1": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0xb2": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:ne", "pos": { "x": 0.5, "y": 0.1 } },
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } },
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } },
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0xb3": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } },
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0xb4": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "0_1:se", "pos": { "x": 0.5, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0xb5": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } }
+        ]
+    },
+    "0xb6": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } },
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } }
+        ],
+        "stairs": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } }
+        ]
+    },
+    "0xb7": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0xb8": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } }
+        ],
+        "stairs": []
+    },
+    "0xb9": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:ne", "pos": { "x": 0.5, "y": 0.1 } },
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "0_1:se", "pos": { "x": 0.5, "y": 0.9 } },
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } }
+        ],
+        "stairs": []
+    },
+    "0xba": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } }
+        ],
+        "stairs": []
+    },
+    "0xbb": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0xbc": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } },
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } },
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } }
+        ],
+        "stairs": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } }
+        ]
+    },
+    "0xbe": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ]
+    },
+    "0xbf": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0xc0": {
+        "portType": "grid_2x2",
+        "doors": [],
+        "stairs": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "1_1:n", "pos": { "x": 0.75, "y": 0.6 } }
+        ]
+    },
+    "0xc1": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } },
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } },
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0xc2": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } },
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } },
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } },
+            { "port": "1_0:se", "pos": { "x": 0.9, "y": 0.5 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0xc3": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "0_0:sw", "pos": { "x": 0.1, "y": 0.5 } },
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0xc4": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:ne", "pos": { "x": 0.5, "y": 0.1 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0xc5": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } },
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0xc6": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 } },
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } },
+            { "port": "1_0:e", "pos": { "x": 0.9, "y": 0.25 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0xc7": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "0_0:w", "pos": { "x": 0.1, "y": 0.25 } },
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0xc8": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 } }
+        ],
+        "stairs": []
+    },
+    "0xc9": {
+        "portType": "default",
+        "doors": [
+            { "port": "n", "pos": { "x": 0.5, "y": 0.1 } },
+            { "port": "s", "pos": { "x": 0.5, "y": 0.9 }, "lobby": 1 }
+        ],
+        "stairs": []
+    },
+    "0xcb": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:se", "pos": { "x": 0.5, "y": 1 } },
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 1 } },
+            { "port": "1_0:e", "pos": { "x": 1, "y": 0.25 } },
+            { "port": "1_0:se", "pos": { "x": 0.9, "y": 0.5 } },
+            { "port": "1_1:e", "pos": { "x": 1, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0xcc": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "0_0:w", "pos": { "x": 0, "y": 0.25 } },
+            { "port": "0_0:sw", "pos": { "x": 0.1, "y": 0.5 } },
+            { "port": "0_1:w", "pos": { "x": 0, "y": 0.75 } },
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 1 } },
+            { "port": "0_1:se", "pos": { "x": 0.5, "y": 1 } }
+        ],
+        "stairs": []
+    },
+    "0xce": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ],
+        "stairs": []
+    },
+    "0xd0": {
+        "portType": "grid_2x2",
+        "doors": [],
+        "stairs": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "1_1:n", "pos": { "x": 0.75, "y": 0.6 } }
+        ]
+    },
+    "0xd1": {
+        "portType": "grid_4x4",
+        "doors": [
+            { "port": "0_0:ne", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "2_0:ne", "pos": { "x": 0.75, "y": 0.1 } }
+        ],
+        "stairs": [
+            { "port": "1_0:n", "pos": { "x": 0.375, "y": 0.1 } }
+        ]
+    },
+    "0xd2": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ],
+        "stairs": [
+            { "port": "1_1:n", "pos": { "x": 0.75, "y": 0.6 } }
+        ]
+    },
+    "0xd5": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 }, "lobby": 1 }
+        ],
+        "stairs": []
+    },
+    "0xd6": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0.1 } },
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "1_1:s", "pos": { "x": 0.75, "y": 0.9 }, "lobby": 1 }
+        ],
+        "stairs": []
+    },
+    "0xd8": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0xd9": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } },
+            { "port": "1_1:e", "pos": { "x": 0.9, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0xda": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:w", "pos": { "x": 0.1, "y": 0.75 } }
+        ],
+        "stairs": [
+            { "port": "0_1:n", "pos": { "x": 0.25, "y": 0.6 } }
+        ]
+    },
+    "0xdb": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:ne", "pos": { "x": 0.5, "y": 0 } },
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0 } },
+            { "port": "0_1:se", "pos": { "x": 0.5, "y": 0.9 }, "lobby": 1 },
+            { "port": "1_0:se", "pos": { "x": 0.9, "y": 0.5 } },
+            { "port": "1_1:e", "pos": { "x": 1, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0xdc": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_0:n", "pos": { "x": 0.25, "y": 0 } },
+            { "port": "0_0:ne", "pos": { "x": 0.5, "y": 0 } },
+            { "port": "0_0:sw", "pos": { "x": 0.1, "y": 0.5 } },
+            { "port": "0_1:w", "pos": { "x": 0, "y": 0.75 } }
+        ],
+        "stairs": []
+    },
+    "0xde": {
+        "portType": "grid_2x2",
+        "doors": [],
+        "stairs": []
+    },
+    "0xe0": {
+        "portType": "grid_2x2",
+        "doors": [
+            { "port": "0_1:s", "pos": { "x": 0.25, "y": 0.9 }, "lobby": 1 }
+        ],
+        "stairs": [
+            { "port": "1_0:n", "pos": { "x": 0.75, "y": 0.1 } }
+        ]
+    }
+}
