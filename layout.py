@@ -116,7 +116,7 @@ class DungeonGraph:
 
     def transition(self, src, src_pos, dst, dst_pos, transition_type):
         if not self.getEdge(src, src_pos, dst, dst_pos, transition_type) and not self.getEdge(dst, dst_pos, src, src_pos, transition_type):
-            src_n = self.getNode(src)
+            src_n = self.ensureNode(src)
             dst_n = self.ensureNode(dst)
 
             assert src_n != None
@@ -265,7 +265,7 @@ class DungoenTab(QGraphicsView):
             self.edgeItems[end_item] = e
 
             edge_cnt += 1
-            if edge_cnt > len(self.edge_colors):
+            if edge_cnt >= len(self.edge_colors):
                 edge_cnt = 0
 
         # Adjust camera bounds
